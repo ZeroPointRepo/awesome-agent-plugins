@@ -270,6 +270,7 @@ maintained skills/MCP servers that would make excellent plugins. Once one of the
 it graduates to the catalog above (via PR — see [Contributing](#-contributing)).
 
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) by [ahujasid](https://github.com/ahujasid) — control Blender 3D from any LLM. **[mcp]**
+- [AllRates-Today/central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) by [AllRates-Today](https://github.com/AllRates-Today) — official exchange rates from central banks, tax and customs authorities. **[mcp]**
 - [anthropics/skills](https://github.com/anthropics/skills) by [Anthropic](https://github.com/anthropics) — the official reference repo for the Agent Skills format that every plugin's `skills/` folder builds on. **[skills]**
 - [browserbase/skills](https://github.com/browserbase/skills) by [Browserbase](https://github.com/browserbase) — official agent skills for driving a real browser via Stagehand; a second Browser & Automation plugin candidate. **[mcp]**
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) by [Cloudflare](https://github.com/cloudflare) — manage Cloudflare resources (Workers, KV, R2, DNS) from an agent. **[mcp]**
