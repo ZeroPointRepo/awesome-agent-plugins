@@ -160,7 +160,7 @@ remains listed under DevOps.
 >
 > A GitHub code search for that exact `$schema` string in files named `plugin.json` now returns **2,204 files
 > across roughly 140 distinct repositories**, including `huggingface/diffusers`, `remotion-dev/remotion`,
-> `aws/agent-toolkit-for-aws`, `apache/magpie`, `BuilderIO/agent-native`, `inkeep/open-knowledge`,
+> `aws/agent-toolkit-for-aws`, `apache/magpie`, `BuilderIO/agent-native`, `inkeep/openknowledge`,
 > `SalesforceCommerceCloud/b2c-developer-tooling`, `CrowdStrike/fusion-skills`, `GitGuardian/agent-skills`,
 > `vuetifyjs/mcp` and `perplexityai/modelcontextprotocol`.
 >
@@ -209,7 +209,7 @@ Tags: **production** (used in the wild) · **beta** · **experimental** · **ref
 - [database-data-management](https://github.com/github/awesome-copilot/tree/main/plugins/database-data-management) by [Awesome Copilot Community](https://github.com/github/awesome-copilot) — PostgreSQL/SQL Server administration, optimization and data-management guidance. **[production]**
 - [hindsight](https://github.com/hindsightai/hindsight/tree/main/hindsight-integrations/agent-plugin) by [Vectorize](https://hindsight.vectorize.io) — long-term agent memory (retain/recall/reflect) exposed as portable MCP tools. **[production]**
 - [neon-postgres](https://github.com/neondatabase/agent-skills) by [Neon](https://neon.com) — manage a Neon serverless Postgres backend: branching, object storage, functions, AI Gateway. **[production]**
-- [open-knowledge](https://github.com/inkeep/open-knowledge/tree/main/packages/plugin) by [Inkeep](https://inkeep.com) — a CRDT knowledge base with real-time collaboration, exposed to agents as tools. **[production]**
+- [openknowledge](https://github.com/inkeep/openknowledge/tree/main/packages/plugin) by [Inkeep](https://inkeep.com) — a CRDT knowledge base with real-time collaboration, exposed to agents as tools. **[production]**
 - [qdrant](https://github.com/qdrant/mcp-server-qdrant/tree/master/kiro-power) by [Qdrant](https://qdrant.tech) — stores and retrieves semantic memories via vector search. **[production]**
 - [upstash](https://github.com/upstash/skills) by [Upstash](https://upstash.com) — skills for the Upstash SDKs: Redis, QStash, Workflow, Box, Ratelimit, Vector and Search. **[production]**
 - [zillapi](https://github.com/ZeroPointRepo/zillow-plugin) by [Zillapi](https://zillapi.com) — live Zillow property data: Zestimates, full records, comps and listing search on 160M+ U.S. homes. **[production]**
