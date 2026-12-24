@@ -241,6 +241,7 @@ Tags: **production** (used in the wild) · **beta** · **experimental** · **ref
 - [aws-cloud-development](https://github.com/github/awesome-copilot/tree/main/plugins/aws-cloud-development) by [Awesome Copilot Community](https://github.com/github/awesome-copilot) — AWS infrastructure-as-code, serverless, architecture patterns and cost optimization. **[production]**
 - [aws-core](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core) by [Amazon Web Services](https://aws.amazon.com/products/developer-tools/agent-toolkit-for-aws/) — official AWS skills for IaC (CDK/CloudFormation), core services, databases, observability and cost optimization. **[production]**
 - [devops-oncall](https://github.com/github/awesome-copilot/tree/main/plugins/devops-oncall) by [Awesome Copilot Community](https://github.com/github/awesome-copilot) — incident triage prompts and a chat mode for DevOps/Azure on-call response. **[production]**
+- [jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins/tree/codex-plugin) by [PerrinYong](https://github.com/PerrinYong) — set up Jenkins CI/CD, track builds, diagnose failures and verify artifacts via an Agent Skill and Go CLI. **[beta]**
 - [sentry](https://github.com/getsentry/sentry-for-ai/tree/main/src/plugins/agent-plugin) by [Sentry](https://sentry.io) — set up Sentry, debug production issues from real stack traces, and configure alerting and release health from the agent. **[production]**
 
 ### Content & Media
