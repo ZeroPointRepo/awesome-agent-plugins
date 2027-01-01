@@ -220,6 +220,7 @@ Tags: **production** (used in the wild) · **beta** · **experimental** · **ref
 - [exa](https://github.com/exa-labs/exa-mcp-server) by [Exa](https://docs.exa.ai/reference/exa-mcp) — real-time web search, code search and web crawling with configurable tool selection. **[production]**
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) by [K-Dense Inc.](https://k-dense.ai) — 158 ready-to-use scientific and research skills across biology, chemistry, medicine and drug discovery. **[production]**
 - [stayingapi](https://github.com/stayingapi/hotel-vacation-rental-mcp) by [StayingAPI](https://stayingapi.com) — search, availability, pricing and cross-OTA price comparison across Airbnb, Booking.com, Vrbo and Google Hotels. **[production]**
+- [thejobsapi](https://github.com/thejobsapi/skills) by [The Jobs API](https://thejobsapi.com/) — search employer job postings by city, compare advertised salaries and open direct application links. **[beta]**
 
 ### Browser & Automation
 
