@@ -138,12 +138,12 @@ If you run one of the `❓` cells day to day, open a PR — a one-line source li
 
 ## ⭐ Plugin of the Week
 
-**[remotion](https://github.com/remotion-dev/remotion/tree/main/packages/codex-plugin)** by
-[Remotion](https://remotion.dev) — at 57,211 stars this is the largest project yet to ship a manifest carrying
-the canonical `$schema`, and it is a useful signal precisely because Remotion is not an agent company. Video
+**[remotion](https://github.com/remotion-dev/remotion/tree/main/packages/agent-plugin)** by
+[Remotion](https://remotion.dev) — the plugin now lives in `packages/agent-plugin`, with its manifest in
+`.codex-plugin/plugin.json`. Video
 rendering is one of the few tasks where an agent cannot check its own work by reading the output, so the
 skills cover the parts that go wrong silently: frame-accurate timing, audio sync, caption placement and the
-3D compositing API. Install: point a compliant client at `packages/codex-plugin` in the repo above.
+3D compositing API. Install: point Codex at `packages/agent-plugin` in the repo above.
 
 Last week's pick, [sentry](https://github.com/getsentry/sentry-for-ai/tree/main/src/plugins/agent-plugin),
 remains listed under DevOps.
@@ -236,7 +236,7 @@ Tags: **production** (used in the wild) · **beta** · **experimental** · **ref
 
 ### DevOps
 
-- [agentic-bundle-devops-cloud](https://github.com/sickn33/agentic-awesome-skills/tree/main/plugins/agentic-bundle-devops-cloud) by [sickn33 and contributors](https://github.com/sickn33/agentic-awesome-skills) — portable DevOps & Cloud skills bundle: AWS serverless, CI/CD, Docker, Kubernetes, Terraform. **[production]**
+- [aasb-aas-devops-cloud](https://github.com/sickn33/agentic-awesome-skills/tree/main/plugins/aasb-aas-devops-cloud) by [sickn33 and contributors](https://github.com/sickn33/agentic-awesome-skills) — portable DevOps & Cloud skills bundle: AWS serverless, CI/CD, Docker, Kubernetes, Terraform. **[production]**
 - [aws-agents](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents) by [AWS](https://github.com/aws) — build, deploy and operate agents on AWS, with scaffolding for Amazon Bedrock AgentCore. **[production]**
 - [aws-cloud-development](https://github.com/github/awesome-copilot/tree/main/plugins/aws-cloud-development) by [Awesome Copilot Community](https://github.com/github/awesome-copilot) — AWS infrastructure-as-code, serverless, architecture patterns and cost optimization. **[production]**
 - [aws-core](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core) by [Amazon Web Services](https://aws.amazon.com/products/developer-tools/agent-toolkit-for-aws/) — official AWS skills for IaC (CDK/CloudFormation), core services, databases, observability and cost optimization. **[production]**
@@ -245,7 +245,7 @@ Tags: **production** (used in the wild) · **beta** · **experimental** · **ref
 
 ### Content & Media
 
-- [remotion](https://github.com/remotion-dev/remotion/tree/main/packages/codex-plugin) by [Remotion](https://remotion.dev) — programmatic video: animation, audio, captions and 3D compositing, from the Remotion repo itself. **[production]**
+- [remotion](https://github.com/remotion-dev/remotion/tree/main/packages/agent-plugin) by [Remotion](https://remotion.dev) — programmatic video: animation, audio, captions and 3D compositing, from the Remotion repo itself. **[production]**
 - [skill-image-gen](https://github.com/github/awesome-copilot/tree/main/plugins/skill-image-gen) by [adamd9](https://github.com/adamd9) — AI image generation (OpenAI gpt-image-2, Google Gemini) from inside your coding workflow, BYO API key. **[production]**
 - [transcriptapi](https://github.com/ZeroPointRepo/youtube-mcp) by [TranscriptAPI](https://transcriptapi.com) — YouTube transcripts, video and channel search, playlist extraction, no API key to manage. **[production]**
 
@@ -289,7 +289,7 @@ it graduates to the catalog above (via PR — see [Contributing](#-contributing)
   npx -y ajv-cli@5 validate --spec=draft2020 \
     -s https://agent-plugins.org/schemas/1.0.0/mcp.schema.json -d mcp.json
   ```
-- [`eng/create-plugin.mjs`](https://github.com/github/awesome-copilot/blob/main/eng/create-plugin.mjs) by GitHub — the scaffolder GitHub's own contributors use to generate new plugins inside `awesome-copilot`; a good reference for writing your own.
+- [`.github/scripts/catalog/create-plugin.mjs`](https://github.com/github/awesome-copilot/blob/main/.github/scripts/catalog/create-plugin.mjs) by GitHub — the scaffolder GitHub's own contributors use to generate new plugins inside `awesome-copilot`; a good reference for writing your own.
 
 *This section is intentionally short. If you maintain a standalone Agent Plugins validator, linter, or
 scaffolder, open a PR — it's an empty niche and first-mover here is real.*
